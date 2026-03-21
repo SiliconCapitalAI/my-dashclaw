@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Environment files (NEVER commit these)
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+.env.staging
+*.env
+!.env.example
+
+# Vercel
+.vercel/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.tmp-dev*.log
+.npm-cache/
+
+# Local testing
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+NUL
+nul
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Claude Code local settings
+.claude/
+.desloppify/
+scorecard.png
+
+# Session tracking (root-level only, not app/api/routing/tasks/)
+/tasks/
+
+# Internal planning/agent artifacts
+findings.json
+/conductor/
+/plans/
+
+# Internal docs (not for public repo)
+docs/FAILED_SWARM_LOG.md
+docs/DashClaw positioning shift.txt
+docs/archive/HANDOFF_REPORT.md
+docs/archive/HANDOFF_LOCAL_DB_SPEED.md
+docs/planning/
+
+# Agent tools local data (SQLite databases, secrets)
+agent-tools/tools/*/data/
+agent-tools/secrets/
+
+# Secrets (paranoid mode)
+secrets/
+*.pem
+*.key
+*.crt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+.vercel
+.env*.local
+.gitnexus
+.worktrees/
